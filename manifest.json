@@ -1,0 +1,19 @@
+{
+  "name": "Аналітика МС по єБалам ЦМДО \"ФАЛАНГА\"",
+  "short_name": "ФАЛАНГА · єБали",
+  "description": "Аналітична система моніторингу та підрахунку єБалів ЦМДО ФАЛАНГА",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%230b0f17%22%2F%3E%3Cpath%20d%3D%22M256%2070L110%20130v140c0%2095%2063%20184%20146%20202%2083-18%20146-107%20146-202V130L256%2070z%22%20fill%3D%22none%22%20stroke%3D%22%23f59e0b%22%20stroke-width%3D%2224%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M256%20170v160M176%20250h160%22%20stroke%3D%22%2310b981%22%20stroke-width%3D%2222%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
